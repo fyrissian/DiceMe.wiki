@@ -1,10 +1,10 @@
-Welcome to the DiceMe wiki!
+# Welcome to the DiceMe wiki!
 
 DiceMe is a dice roller app for tabletop roleplaying games such as Dungeons and Dragons, Pathfinder, HackMaster, Dungeon Crawl Classics, Call of Cthulhu, and others of their ilk.
 
 DiceMe has been created using Visual C++ 2010 as a test project for evaluating GitHub.
 
-Roadmap:
+## Roadmap:
 Stage 1: Implement basic UI elements and hook them together. (DONE 2016.12.28)
 
 Stage 2: Implement the Pseudorandom Number Generator that will be used to generate results that will emulate dice rolls. (DONE 2016.12.28)
