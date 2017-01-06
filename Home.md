@@ -9,7 +9,7 @@ Stage 1: Implement basic UI elements and hook them together. (DONE 2016.12.28)
 
 Stage 2: Implement the Pseudorandom Number Generator that will be used to generate results that will emulate dice rolls. (DONE 2016.12.28)
 
-Stage 3: Implement additional die types.
+Stage 3: Implement additional die types. (PARTIALLY DONE 2017.01.03 -- still need to add and hook in editable text field for custom die type)
 
 Stage 4: Implement Select All and Copy in the ListBox control
 
